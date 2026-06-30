@@ -1,0 +1,13 @@
+{
+  "job_description": "Backend Software Engineer. We are hiring a backend engineer to build and maintain REST APIs for a financial services platform. Required skills: Java, Spring Boot, MySQL, JWT authentication, REST APIs, Docker, Spring Data JPA. The ideal candidate has 3+ years of professional backend development experience and is comfortable designing normalized relational schemas and securing endpoints.",
+  "relevance": {
+    "Priya Sharma": 3,
+    "Aditya": 2,
+    "Arjun Mehta": 2,
+    "Neha Kulkarni": 1,
+    "Rahul Verma": 0,
+    "Sana Iqbal": 0
+  },
+  "relevant_threshold": 2,
+  "notes": "Graded relevance 0-3. >= relevant_threshold counts as 'relevant' for binary metrics (precision/recall/MRR/MAP). All grades are used for nDCG. Names must match what pipeline._guess_name extracts from each resume; the harness matches case-insensitively and by substring as a fallback."
+}

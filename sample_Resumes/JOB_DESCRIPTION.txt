@@ -1,0 +1,26 @@
+Backend Software Engineer
+
+About the role:
+We are hiring a Backend Software Engineer to design and ship the REST APIs and
+services that power our FinTech platform. You will own data modeling, API design,
+authentication, and database performance.
+
+Responsibilities:
+- Design and build RESTful APIs using Java and Spring Boot
+- Model relational data and write efficient SQL against MySQL
+- Implement secure authentication and authorization (JWT, OAuth2)
+- Use Spring Data JPA / Hibernate for persistence
+- Write unit and integration tests; participate in code review
+- Containerize services with Docker and deploy via CI/CD
+
+Required skills:
+- Strong Java (Java 17+) and Spring Boot
+- REST API design
+- MySQL / relational databases and SQL
+- Spring Data JPA / Hibernate
+- JWT / OAuth2 authentication
+- Git, Docker
+
+Nice to have:
+- Microservices, Kafka, AWS, Redis
+- 2+ years backend experience
